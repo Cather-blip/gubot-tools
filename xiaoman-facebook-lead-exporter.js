@@ -2,7 +2,7 @@
   'use strict';
 
   var EXPORTER_ID = '__xiaomanFbLeadExporter';
-  var EXPORTER_VERSION = '2026.06.27.2';
+  var EXPORTER_VERSION = '2026.06.27.3';
   var DEFAULT_MAX_PAGES = 500;
   var HEADERS = [
     '创建时间',
@@ -677,7 +677,7 @@
       '<button id="' + EXPORTER_ID + '_all" style="background:#176b5b;color:white;border:0;border-radius:8px;padding:9px 12px;cursor:pointer;font-weight:700;">采集全部分页</button>',
       '<button id="' + EXPORTER_ID + '_current" style="background:#fff;color:#172033;border:1px solid #d0d5dd;border-radius:8px;padding:9px 12px;cursor:pointer;font-weight:700;">只导出当前页</button>',
       '</div>',
-      '<div style="margin-top:10px;color:#667085;font-size:12px;">只读取当前小满页面，并下载到本机，不上传到外部服务。</div>'
+      '<div style="margin-top:10px;color:#667085;font-size:12px;">版本：v' + EXPORTER_VERSION + '。只读取当前小满页面，并下载到本机，不上传到外部服务。</div>'
     ].join('');
 
     document.body.appendChild(panel);
